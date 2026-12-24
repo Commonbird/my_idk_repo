@@ -1,1 +1,1 @@
-# my_idk_repo
+# my_idk_repo นะจ๊ะ
